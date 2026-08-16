@@ -1,6 +1,6 @@
 ### posi3
 
-- [[Home]]
+- [[Overview|Home]]
 - [[Getting Started]]
 - [[Encoder Setup]]
 - [[Preset and Offset]]
